@@ -1,4 +1,4 @@
 # Welcome to the OpendTect-External-Attributes wiki!
 
 ## Python Attributes
-[[Getting Started]]
+[[Getting Started with Python]]
