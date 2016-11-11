@@ -1,0 +1,1 @@
+A good starting point is to copy and rename one of the [script skeletons](https://github.com/waynegm/OpendTect-External-Attributes/tree/master/Python_3/Skeletons) provided in the distribution.
