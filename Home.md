@@ -1,3 +1,4 @@
-Welcome to the OpendTect-External-Attributes wiki!
+# Welcome to the OpendTect-External-Attributes wiki!
 
-[[Local Correlation Attribute]]
+## Python Attributes
+[[Getting Started]]
